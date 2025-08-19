@@ -1,0 +1,334 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  line-height: 1.5;
+}
+/* Font Global */
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Aksen warna */
+:root {
+  --primary: #2e7d32;   /* hijau alami */
+  --secondary: #d4a373; /* coklat muda */
+}
+
+/* Tentang Section */
+.tentang-section {
+  background-color: #fefcf9;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.tentang-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+.tentang-section p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Efek animasi fade-in */
+.produk-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, opacity 0.8s ease;
+  opacity: 0;
+}
+
+.produk-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.produk-card:hover {
+  transform: translateY(-6px);
+}
+
+
+/* Hero Section */
+.hero {
+  background: url('images/DESA LAYOUT.jpg') center center / cover no-repeat;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 60%);
+  color: white;
+  text-align: center;
+  padding-top: 20%;
+  height: 100%;
+}
+
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.logo-kiri,
+.logo-kanan {
+  width: 110px;
+  height: auto;
+  padding: 6px;
+}
+
+.overlay h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.btn-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-container .btn {
+  padding: 10px 20px;
+  margin: 5px;
+  background-color: #6C63FF;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-container .btn:hover {
+  background-color: #574fd6;
+  transform: translateY(-2px);
+}
+
+.btn-container .btn-green {
+  background-color: #E8D8C4;
+  color: #333;
+}
+
+.btn-container .btn-green:hover {
+  background-color: #d6c4b2;
+}
+
+/* Produk Section */
+.produk-section {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.produk-section h2 {
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+}
+
+.produk-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.produk-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.produk-card:hover {
+  transform: translateY(-4px);
+}
+
+.produk-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.produk-card h3 {
+  margin: 10px 0;
+}
+
+.btn-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn-group a {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  background-color: white;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  font-family: 'Segoe UI', sans-serif;
+  transition: all 0.25s ease;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.05);
+}
+
+.btn-group a:hover {
+  border-color: #999;
+  background-color: #f9f9f9;
+  box-shadow: 2px 4px 10px rgba(0,0,0,0.08);
+}
+
+.btn-wa {
+  color: #2e7d32;
+}
+
+.btn-maps {
+  color: #1a237e;
+}
+
+/* Footer */
+.footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+/* Responsiveness */
+@media screen and (max-width: 768px) {
+  .overlay h1 {
+    font-size: 1.8rem;
+  }
+
+  .logo-kiri,
+  .logo-kanan {
+    width: 90px;
+    padding: 4px;
+  }
+
+  .produk-card img {
+    height: 150px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .overlay h1 {
+    font-size: 1.4rem;
+  }
+
+  .btn-container .btn {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+
+  .logo-kiri,
+  .logo-kanan {
+    width: 70px;
+  }
+
+  .produk-card {
+    padding: 12px;
+  }
+
+  .produk-card img {
+    height: 130px;
+  }
+}
+@media screen and (max-width: 480px) {
+  .produk-card {
+    padding: 10px; /* lebih kecil */
+  }
+
+  .produk-card img {
+    width: 100%;
+    height: auto;      /* biar proporsional */
+    max-height: 150px; /* batas maksimal */
+  }
+
+  .tentang-section p {
+    font-size: 0.9rem; /* supaya teks lebih nyaman dibaca */
+    padding: 0 10px;
+  }
+}
+/* Tentang Section lebih hidup */
+.tentang-section {
+  background: linear-gradient(135deg, #fdf6f0, #fff); /* nuansa coklat muda lembut */
+  padding: 60px 20px;
+}
+
+.tentang-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  animation: fadeUp 1s ease-out;
+}
+
+.tentang-section h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: var(--primary);
+  position: relative;
+  font-weight: 600;
+}
+
+.tentang-section h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: var(--secondary);
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.tentang-section p {
+  color: #555;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+/* Animasi muncul ke atas */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
